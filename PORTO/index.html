@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dea Maysa Pramaysty — Portfolio 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR (1 BARIS) -->
+  <nav class="navbar">
+    <div class="nav-links">
+      <a href="#home" class="nav-link active">HOME</a>
+      <a href="#about" class="nav-link">ABOUT ME</a>
+      <a href="#projects" class="nav-link">PROJECT</a>
+      <a href="#certifications" class="nav-link">CERTIFICATION</a>
+      <a href="#organizational" class="nav-link">ORGANIZATIONAL</a>
+    </div>
+    <a href="#contact" class="btn-connect">CONNECT</a>
+  </nav>
+
+  <!-- BAGIAN HERO (dimuat dari sections/hero.html) -->
+  <div id="hero-slot"></div>
+
+  <main>
+    <!-- BAGIAN ABOUT ME (dimuat dari sections/about.html) -->
+    <div id="about-slot"></div>
+
+    <!-- BAGIAN PROJECTS (dimuat dari sections/projects.html) -->
+    <div id="projects-slot"></div>
+
+    <!-- BAGIAN CERTIFICATIONS & ORGANIZATIONAL (dimuat dari sections/certifications.html & sections/organizational.html) -->
+    <section id="certifications" class="folder-wrapper">
+      <div class="grid-2">
+        <div id="certifications-slot"></div>
+        <div id="organizational-slot"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- BAGIAN CONTACT (dimuat dari sections/contact.html) -->
+  <div id="contact-slot"></div>
+
+  <!-- TOMBOL KEMBALI KE ATAS -->
+  <button id="back-to-top" type="button" class="back-to-top" aria-label="Kembali ke atas">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
